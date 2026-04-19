@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - loid Discord Bot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+    
+    <div class="background"></div>
+    <div id="cookieBanner" class="cookie-banner">
+        <div class="cookie-banner-content">
+            <p data-i18n="cookie_banner_text">We use cookies to enhance your experience. Please accept cookies to continue.</p>
+            <div class="cookie-banner-buttons">
+                <button id="acceptCookies" class="btn btn-primary" data-i18n="cookie_accept">Accept Cookies</button>
+                <button id="declineCookies" class="btn btn-secondary" data-i18n="cookie_decline">Decline</button>
+            </div>
+        </div>
+    </div>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="https://i.ibb.co/xtBG471z/Icon-Loid-Forger.jpg" alt="loid" class="logo-img">
+                <span class="gradient-text">loid</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-i18n-nav="home">Home</a></li>
+                <li><a href="about.html" class="nav-link active" data-i18n-nav="about">About</a></li>
+                <li><a href="commands.html" class="nav-link" data-i18n-nav="commands">Commands</a></li>
+                <li><a href="index.html#features" class="nav-link" data-i18n-nav="features">Features</a></li>
+                <li><a href="index.html#invite" class="nav-link invite-btn" data-i18n-nav="invite">Invite</a></li>
+            </ul>
+            <div class="language-select-wrapper">
+                <label class="language-label" for="languageSelect" data-i18n="language_label">Language:</label>
+                <select id="languageSelect" class="language-select">
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="it">Italiano</option>
+                    <option value="ru">Русский</option>
+                    <option value="ko">한국어</option>
+                    <option value="ar">العربية</option>
+                    <option value="ja">日本語</option>
+                    <option value="pt">Português</option>
+                    <option value="zh">中文</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero about-hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="eyebrow">Meet loid</span>
+                <h1>About <span class="gradient-text">loid</span></h1>
+                <p>Discover what makes loid the perfect Discord bot for your server. Learn about our features, capabilities, and commitment to excellence.</p>
+            </div>
+            <div class="hero-image">
+                <img src="https://i.ibb.co/xtBG471z/Icon-Loid-Forger.jpg" alt="loid Bot" class="bot-avatar">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="reveal" data-i18n="section_about">What is <span class="gradient-text">loid</span>?</h2>
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <p>loid is a comprehensive Discord bot designed to enhance your server experience with powerful moderation tools, engaging economy systems, entertainment features, and much more. Built with modern technology and user experience in mind, loid provides everything you need to create an active and well-managed community.</p>
+                    <p>With over <span id="aboutCommandCount">130+</span> commands across <span id="aboutCategoryCount">13</span> different categories, loid offers unparalleled functionality while maintaining an intuitive and easy-to-use interface. Whether you're running a gaming community, educational server, or just want to add some fun to your Discord experience, loid has you covered.</p>
+                </div>
+            </div>
+
+            <h2 class="reveal" data-i18n="section_features">Core Features</h2>
+            <div class="about-grid">
+                <div class="about-card reveal">
+                    <div class="card-icon">🛡️</div>
+                    <h3 data-i18n="feature_moderation">Moderation</h3>
+                    <p data-i18n="feature_moderation_desc">Comprehensive moderation tools including bans, kicks, mutes, warnings, and automated moderation to keep your server safe and secure.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">💰</div>
+                    <h3 data-i18n="feature_economy">Economy</h3>
+                    <p data-i18n="feature_economy_desc">Full-featured economy system with currency, gambling games, leaderboards, and customizable rewards to engage your community.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">🎮</div>
+                    <h3 data-i18n="feature_entertainment">Entertainment</h3>
+                    <p data-i18n="feature_entertainment_desc">Games, trivia, memes, and fun commands to keep your members entertained and active in your server.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">🔧</div>
+                    <h3 data-i18n="feature_utility">Utility</h3>
+                    <p data-i18n="feature_utility_desc">Powerful utility commands for information, weather updates, social media integration, and server management tools.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">🎵</div>
+                    <h3 data-i18n="feature_music">Music</h3>
+                    <p data-i18n="feature_music_desc">High-quality music playback with queue management, playlists, and audio controls for an immersive music experience.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">📊</div>
+                    <h3 data-i18n="feature_leveling">Leveling</h3>
+                    <p data-i18n="feature_leveling_desc">XP-based leveling system with rank tracking, rewards, and customizable leveling channels to motivate member participation.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">🎫</div>
+                    <h3>Tickets</h3>
+                    <p>Advanced ticket system for support requests, bug reports, and private conversations with server staff.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">📝</div>
+                    <h3>Logging</h3>
+                    <p>Comprehensive logging system to track server activity, moderation actions, and member behavior for transparency.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">🎉</div>
+                    <h3>Giveaways</h3>
+                    <p>Easy-to-use giveaway system with customizable requirements, automatic winner selection, and prize management.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">⭐</div>
+                    <h3>Starboard</h3>
+                    <p>Starboard system to highlight popular messages and create a hall of fame for your best community content.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">🎯</div>
+                    <h3>Welcome</h3>
+                    <p>Customizable welcome messages, auto-roles, and departure messages to make new members feel at home.</p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">🔄</div>
+                    <h3>Reminders</h3>
+                    <p>Personal and server-wide reminder system to help members stay organized and on track.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="reveal">By the Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <h3>130+</h3>
+                    <p>Commands</p>
+                </div>
+                <div class="stat-card reveal">
+                    <h3>13</h3>
+                    <p>Categories</p>
+                </div>
+                <div class="stat-card reveal">
+                    <h3>99.9%</h3>
+                    <p>Uptime</p>
+                </div>
+                <div class="stat-card reveal">
+                    <h3>∞</h3>
+                    <p>Customizable</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="footer_copy">© 2026 loid bot. Made by loid team with ❤️</p>
+            
+            <div class="view-counter" id="viewCounter">
+                <span class="pulse-dot"></span>
+                <span data-i18n="total_views">Total Views:</span>
+                <span id="viewCount">...</span>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="commands.html">Commands</a>
+                <a href="about.html">About</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

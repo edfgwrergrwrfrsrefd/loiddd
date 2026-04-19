@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commands - loid Discord Bot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+    
+    <div class="background"></div>
+
+    <!-- Cookie Banner -->
+    <div id="cookieBanner" class="cookie-banner">
+        <div class="cookie-banner-content">
+            <p data-i18n="cookie_banner_text">We use cookies to enhance your experience. Please accept cookies to continue.</p>
+            <div class="cookie-banner-buttons">
+                <button id="acceptCookies" class="btn btn-primary" data-i18n="cookie_accept">Accept Cookies</button>
+                <button id="declineCookies" class="btn btn-secondary" data-i18n="cookie_decline">Decline</button>
+            </div>
+        </div>
+    </div>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://i.ibb.co/xtBG471z/Icon-Loid-Forger.jpg" alt="loid" class="logo-img">
+                <span class="gradient-text">loid</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-i18n-nav="home">Home</a></li>
+                <li><a href="about.html" class="nav-link" data-i18n-nav="about">About</a></li>
+                <li><a href="commands.html" class="nav-link active" data-i18n-nav="commands">Commands</a></li>
+                <li><a href="index.html#features" class="nav-link" data-i18n-nav="features">Features</a></li>
+                <li><a href="index.html#invite" class="nav-link invite-btn" data-i18n-nav="invite">Invite</a></li>
+            </ul>
+            <div class="language-select-wrapper">
+                <label class="language-label" for="languageSelect" data-i18n="language_label">Language:</label>
+                <select id="languageSelect" class="language-select">
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="it">Italiano</option>
+                    <option value="ru">Русский</option>
+                    <option value="ko">한국어</option>
+                    <option value="ar">العربية</option>
+                    <option value="ja">日本語</option>
+                    <option value="pt">Português</option>
+                    <option value="zh">中文</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Commands Hero Section -->
+    <section id="commands" class="commands">
+        <div class="container">
+            <div class="commands-hero">
+                <div class="commands-hero-left">
+                    <img src="https://i.ibb.co/xtBG471z/Icon-Loid-Forger.jpg" alt="loid bot" class="commands-hero-avatar">
+                    <div>
+                        <h2 data-i18n="command_heading">Commands</h2>
+                        <p data-i18n="command_subtitle">Explore all available commands organized by category. Search or filter by section to find exactly what you need.</p>
+                    </div>
+                </div>
+                <div class="commands-summary">
+                    <span id="commandCount" data-i18n="commands_total">130+</span>
+                    <span id="commandStatus" data-i18n="showing_commands">Showing 130+ commands</span>
+                </div>
+            </div>
+
+            <!-- Commands Panel -->
+            <div class="commands-panel">
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="search-bar" 
+                        placeholder="Search commands..."
+                        data-i18n-placeholder="search_placeholder"
+                    >
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div id="categoryButtons" class="category-buttons"></div>
+
+                <!-- Commands Display Area -->
+                <div id="commandsContainer" class="commands-container"></div>
+
+                <!-- No Results Message -->
+                <div id="noResults" class="no-results" style="display: none;">
+                    <p data-i18n="no_results">No commands found matching your search.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="footer_copy">© 2026 loid bot. Made by loid team with ❤️</p>
+
+            <div class="view-counter" id="viewCounter">
+                <span class="pulse-dot"></span>
+                <span data-i18n="total_views">Total Views:</span>
+                <span id="viewCount">...</span>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="commands.html">Commands</a>
+                <a href="about.html">About</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
